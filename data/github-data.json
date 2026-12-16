@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T17:44:56.058Z",
+  "fetchedAt": "2026-12-16T10:39:31.654Z",
   "user": {
     "login": "wisnushaputra",
     "name": "wisnu shaputra",
@@ -18,11 +18,11 @@
       "name": "NMS-OLT",
       "full_name": "wisnushaputra/NMS-OLT",
       "html_url": "https://github.com/wisnushaputra/NMS-OLT",
-      "description": null,
+      "description": "NMS OLT support untuk OLT ZTE dan OLT huawei digunakan secara internal ",
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "updated_at": "2026-12-14T23:24:34Z",
+      "updated_at": "2026-12-16T10:07:41Z",
       "fork": false,
       "topics": []
     },
